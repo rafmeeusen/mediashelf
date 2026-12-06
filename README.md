@@ -18,9 +18,21 @@ Limitations
 - single-user app 
 
 
+## Requirements
+
+- tested on Linux only
+- requires docker compose
+
 ## Setup
 
-Preparation: you need an external SQL database. (easy enough with docker)
+
+docker compose up -d
+
+
+
+
+
+
 
 
 
