@@ -2,6 +2,34 @@ services:
   app:
     build: .
     network_mode: host
+    extra_hosts:
+      # app runs on the host network; the db service publishes 5432 on
+      # localhost only, so "db" must resolve to 127.0.0.1 inside the app
+      # container.
+      - "db:127.0.0.1"
     env_file:
       - .env
+    depends_on:
+      db:
+        condition: service_healthy
     restart: unless-stopped
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mediashelf}
+      POSTGRES_USER: ${POSTGRES_USER:-mediashelf}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mediashelf} -d ${POSTGRES_DB:-mediashelf}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  db-data:
