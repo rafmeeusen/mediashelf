@@ -3,4 +3,8 @@
 - boeken verwijderen uit mijn lijst (e.g per ongeluk toegevoegd, of andere reden)
 - boeken: fictie/non-fictie ook van belang
 - online bereikbaar / op mijn VPS draaien. 
+- jaar van boek kan niet kleiner zijn dan 1900; ook aanpassen
+
+- is volgende nuttig?  https://www.themoviedb.org/
+- norwegian wood: auteur niet leesbaar erin...
 

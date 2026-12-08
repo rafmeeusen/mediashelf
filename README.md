@@ -3,6 +3,14 @@
 Your personal digital tracking of books, films, TV series, podcasts etc. 
 Serves as your "to read", "to listen", "to watch" lists", and also your "have read", "have seen" records.
 
+## Alternatives
+
+Considered and/or tried out, but didn't satisfy me:
+
+- https://github.com/bonukai/MediaTracker
+- https://github.com/IgnisDa/ryot
+
+
 ## Features/limitations
 
 ### Features
