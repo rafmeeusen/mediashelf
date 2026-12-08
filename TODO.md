@@ -8,3 +8,5 @@
 - is volgende nuttig?  https://www.themoviedb.org/
 - norwegian wood: auteur niet leesbaar erin...
 
+- paar media hebben velden die ik nergens anders vind, o.a. of ze in bibliotheek beschikbaar zijn
+
